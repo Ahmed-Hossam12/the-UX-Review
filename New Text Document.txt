@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/utilities.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="header-all-content">
+                <div class="header-title">
+                    <span>The UX</span>
+                    <span>Review</span>
+                </div> <!--/header-title-->
+                <div class="header-links">
+                    <ul>
+                        <li>
+                            <a href="">Home</a>
+                            <img src="images/icons/star-solid-full.png" alt="star-solid-full">
+                        </li>
+                        <li>
+                            <a href="">latest Articles</a>
+                            <img src="images/icons/star-solid-full.png" alt="star-solid-full">
+                        </li>
+                        <li>
+                            <a href="">Authors</a>
+                            <img src="images/icons/star-solid-full.png" alt="star-solid-full">
+                        </li>
+                        <li>
+                            <a href="">communities</a>
+                            <img src="images/icons/star-solid-full.png" alt="star-solid-full">
+                        </li>
+                    </ul>
+                </div> <!--/header-links-->
+                <div class="toggle-menu">
+                    <div class="header-anchor">
+                        <a class="" href="#menu">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </a>
+                    </div> <!--/header-anchor-->
+                    <div class="sidebar" id="menu">
+                        <div class="transparent">
+                        </div>
+                        <div class="sidebar-all-content">
+                        <div class="sidebar-content">
+                            <div class="div-menu font-18 l-h-24 f-w-900">
+                                Menu
+                            </div>
+                            <a href="">
+                                <svg class="svg-inline--fa fa-xmark" aria-hidden="true" focusable="false"
+                                    data-prefix="fas" data-icon="xmark" role="img" xmlns="http://www.w3.org/2000/svg"
+                                    viewBox="0 0 384 512" data-fa-i2svg="">
+                                    <path fill="currentColor"
+                                        d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </div>
+                        <ul class="ul1 font-15 f-w-700 l-h-21">
+                            <li><a href="" >Home</a></li>
+                            <li><a href="">latest articles</a></li>
+                            <li><a href="">Authors</a></li>
+                            <li><a href="">communities</a></li>
+                        </ul>
+                        <a class="a1" href="">
+                            <img src="images/icons/rocket-solid-full.png" alt="rocket-solid-full" class="img1">
+                            <span>Subscribe Now</span>
+                        </a>
+                    </div>
+                    </div> <!--/sidebar-->
+                </div> <!--/toggle-menue-->
+            </div> <!--/header-all-content-->
+        </div> <!--/container-->
+    </div> <!--/header-->
+</body>
+
+</html>
+
+
+
+
+Css
+
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width:90%;
+    margin: auto;
+}
+.header-all-content{
+    display: flex;
+    background-color: aqua;
+}
+:root{
+    --color-black: rgb(0, 0, 0);
+    font-family: "Exo", sans-serif;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+.toggle-menu{
+    position: relative;
+}
+.toggle-menu  a >span{
+    margin-bottom: 5px;
+    display:block;
+    width:30px;
+    height:3px;
+    background-color: black;
+    border-radius: 20px;
+}
+.header-anchor{
+    border:2px solid;
+    position: fixed;
+    /* display: none; */
+    padding: 10px;
+    top:10px;
+    right:10px;
+    border-radius: 7px;
+}
+img{
+    width:20px;
+}
+svg{
+    width:30px;
+}
+.sidebar{
+    width:100%;
+    
+}
+.sidebar-all-content{
+    /* background-color: blue; */
+    position: fixed;
+    width:70%;
+    top:0;
+    right:0;
+    height: 100vh;
+    padding: 10px;
+    display: none;
+}
+.sidebar-content{
+    /* background-color: aqua; */
+    display:flex;
+    justify-content: space-between;
+    border-bottom: 3px solid;
+    border-top:3px solid ;
+}
+.div-menu{
+    margin-top: 15px;
+}
+.ul1{
+    margin-top: 20px;
+}
+.ul1 li{
+    margin-bottom: 10px;
+}
+.ul1 li a{
+        color: var(--color-black);
+}
+.transparent{
+    position: fixed;
+    top:0px;
+    left:0px;    
+    width:30%;
+    height: 700px;
+    opacity:0.8;
+    background-color: rgb(0, 0, 0);
+    display: none;
+}
+.div-menu + a{
+    margin-top: 15px;
+}
+svg{
+    color:black;
+    border:2px solid;
+    padding: 5px;
+}
+.img1{
+    width:30px;
+    color:var(--color-black)
+}
+.a1{
+    width:200px;
+    display: flex;
+    background-color: brown;
+}
